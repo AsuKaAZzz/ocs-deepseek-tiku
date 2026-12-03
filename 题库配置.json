@@ -1,0 +1,20 @@
+[
+  {
+    "name": "DeepSeek AI 题库",
+    "homepage": "http://127.0.0.1:18080",
+    "url": "http://127.0.0.1:18080/tiku",
+    "method": "post",
+    "type": "GM_xmlhttpRequest",
+    "contentType": "json",
+    "responseType": "json",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "data": {
+      "title": "${title}",
+      "options": "${options}",
+      "type": "${type}"
+    },
+    "handler": "return (res) => [res.question, res.answer]"
+  }
+]

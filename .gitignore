@@ -1,0 +1,25 @@
+# ===== 本地配置（含 API Key，绝对不要提交）=====
+config.json
+config.local.json
+*.local.json
+
+# ===== 运行时产物 =====
+db.json
+logs/
+*.log
+
+# ===== 便携 Node 运行时（体积大，用户自备）=====
+node/
+nodejs/
+
+# ===== 修复脚本留下的注册表备份 =====
+schannel-backup-*.txt
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
