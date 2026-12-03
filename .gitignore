@@ -23,3 +23,6 @@ schannel-backup-*.txt
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# 本机发布脚本，不分发
+push-to-github.bat
